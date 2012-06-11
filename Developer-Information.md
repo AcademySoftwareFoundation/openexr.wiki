@@ -25,6 +25,13 @@ When you make the patch be sure that you have merge in the latest from the maste
 
 Upon receiving the patch we'll create a local branch and patch in the changes to see what's what. If the patch won't apply we'll ask you to to try generating a clean patch. If it all works out then we'll apply the patch to master and push the changes to github.
 
+## Commits
+### Commit Message Formats
+In general, commit messages should be composed of two sections.
+The first line should be a brief description of what's been done. Then a blank line and then a more detailed descriptions as appropriate. 
+A consistent approach should make it easier to navigate around the code base.
+
+
 ## References
 This is a great source of information in all matters git; http://git-scm.com/book
 
