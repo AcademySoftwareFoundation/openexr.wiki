@@ -1,4 +1,17 @@
-# Information for Developer Contributions
+
+# Information for Developers
+
+## Getting Started
+
+Some simple steps to get you started:
+
+* Sign in with your git hub account / create a new one.
+* Hit the Fork button to create your remote copy of the repository.
+* Clone the newly forked repository into your workspace with: 
+*     git@github.com:<username>/openexr-1.git
+
+The above will create a copy of the repository in your working directory. From there, please follow the instructions in the README files as to how to build the source code.
+
 
 
 ## Submissions
@@ -7,11 +20,7 @@
 Before we are able to accept any non-trivial submissions we must have a valid Contributor License Agreement (CLA) in place with you. You can grab this document from the downloads sections right here on github
  
 ### Submission Process
-Working with git makes it easy for developers to contribute to the OpenEXR. In general, you should do something like:
-
-1. Fork off to your own repository
-1. Make changes as needed
-1. Supply a patch / Submit a pull request [1]
+Working with git makes it easy for developers to contribute to the OpenEXR. In general, once you have forked and cloned your copy of the repository, see the Getting Started section above, you can supply a patch via email (cc the openexr-dev list) or submit a pull request [1]
 
 In order to preserve a clean history of changes we wish to largely avoid making straight merges. Instead, we take the approach of working with patches via the following commands
 
