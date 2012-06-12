@@ -1,16 +1,15 @@
 # Information for Developers
 
+
 ## Getting Started
 
 Some simple steps to get you started:
 
 * Sign in with your git hub account / create a new one.
 * Hit the Fork button to create your remote copy of the repository.
-* Clone the newly forked repository into your workspace with: 
-      git@github.com:<username>/openexr-1.git
+* Clone the newly forked repository into your workspace with: `git@github.com:<username>/openexr-1.git`
 
 The above will create a copy of the repository in your working directory. From there, please follow the instructions in the README files as to how to build the source code.
-
 
 
 ## Submissions
@@ -21,15 +20,9 @@ Before we are able to accept any non-trivial submissions we must have a valid Co
 ### Submission Process
 Working with git makes it easy for developers to contribute to the OpenEXR. In general, once you have forked and cloned your copy of the repository, see the Getting Started section above, you can supply a patch via email (cc the openexr-dev list) or submit a pull request [1]
 
-In order to preserve a clean history of changes we wish to largely avoid making straight merges. Instead, we take the approach of working with patches via the following commands
+In order to preserve a clean history of changes we wish to largely avoid making straight merges. Instead, we take the approach of working with patches via the commands: `git format-patch` and `git am` commands.
 
-    git format-patch
-
-and
-
-    git am commands
-
-When you make the patch be sure that you have merge in the latest from the master branch. Also, for good practise, attempt a dry run with the --check option to check for any issues. 
+When you make the patch be sure that you have merge in the latest from the master branch. Also, for good practice, attempt a dry run with the --check option to check for any issues. 
 
 Upon receiving the patch we'll create a local branch and patch in the changes to see what's what. If the patch won't apply we'll ask you to to try generating a clean patch. If it all works out then we'll apply the patch to master and push the changes to github.
 
