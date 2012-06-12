@@ -1,4 +1,3 @@
-
 # Information for Developers
 
 ## Getting Started
@@ -8,7 +7,7 @@ Some simple steps to get you started:
 * Sign in with your git hub account / create a new one.
 * Hit the Fork button to create your remote copy of the repository.
 * Clone the newly forked repository into your workspace with: 
-*     git@github.com:<username>/openexr-1.git
+      git@github.com:<username>/openexr-1.git
 
 The above will create a copy of the repository in your working directory. From there, please follow the instructions in the README files as to how to build the source code.
 
