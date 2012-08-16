@@ -22,7 +22,7 @@ Working with git makes it easy for developers to contribute to the OpenEXR. In g
 
 In order to preserve a clean history of changes we wish to largely avoid making straight merges. Instead, we take the approach of working with patches via the commands: `git format-patch` and `git am` commands.
 
-When you make the patch be sure that you are up to date with the branch you intend the changes to go into. Also, for good practice, attempt a dry run with the command git apply --verbose --check <patch name> to check for any issues. 
+When you make the patch be sure that you are up to date with the branch you intend the changes to go into. Also, for good practice, attempt a dry run with the command `git apply --verbose --check <patch name>` to check for any issues. 
 
 Upon receiving the patch we'll create a local branch and patch in the changes to see what's what. If the patch won't apply we'll ask you to to try generating a clean patch. If it all works out then we'll apply the patch to master and push the changes to github.
 
