@@ -15,7 +15,7 @@ The above will create a copy of the repository in your working directory. From t
 ## Submissions
 
 ### Legal
-Before we are able to accept any non-trivial submissions we must have a valid Contributor License Agreement (CLA) in place with you. You can grab this document from the downloads sections right here on github
+Before we are able to accept any submissions we must have a valid Contributor License Agreement (CLA) in place with you. You can grab this document from the downloads sections right here on github. Please returned a signed copy to pstanczyk@ilm.com.
  
 ### Submission Process
 Working with git makes it easy for developers to contribute to the OpenEXR. In general, once you have forked and cloned your copy of the repository, see the Getting Started section above, you can supply a patch via email (cc the openexr-dev list) or submit a pull request [1]
