@@ -1,15 +1,8 @@
-![OpenEXR logo](http://openexr.com/images/exr_logo2.jpg)
+##  Welcome to the OpenEXR Wiki! Please select a topic from the list below:
 
-
-OpenEXR is a high dynamic-range (HDR) image file format developed by Industrial Light & Magic for use in computer imaging applications.
-
-OpenEXR is used by ILM on all motion pictures currently in production. The first movies to employ OpenEXR were Harry Potter and the Sorcerers Stone, Men in Black II, Gangs of New York, and Signs. Since then, OpenEXR has become ILM's main image file format.
-
-OpenEXR's features include:
-
-* Higher dynamic range and color precision than existing 8- and 10-bit image file formats.
-Support for 16-bit floating-point, 32-bit floating-point,	and 32-bit integer pixels. The 16-bit floating-point format, called "half", is compatible with the half data type in NVIDIA's Cg graphics language and is supported natively on their new GeForce FX and Quadro FX 3D graphics solutions.
-* Multiple lossless image compression algorithms. Some of the included codecs can achieve 2:1 lossless compression ratios on images with film grain.
-* Extensibility. New compression codecs and image types can easily be added by extending the C++ classes included in the OpenEXR software distribution. New image attributes (strings, vectors, integers, etc.) can be added to OpenEXR image headers without affecting backward compatibility with existing OpenEXR applications.
-
-ILM has released OpenEXR as free software. More information about OpenEXR can be found on the project homepage : http://www.openexr.com
+### [Technical Introduction](https://github.com/smartin-13/openexr-website/wiki/Technical-Introduction)<br>
+### [Reading and Writing OpenEXR Image Files with the ILMImf Library](https://github.com/smartin-13/openexr-website/wiki/Reading-and-Writing-OpenEXR-Image-Files-with-the-IlmImf-Library)<br>
+### [The OpenEXR File Layout](https://github.com/smartin-13/openexr-website/wiki/OpenEXR-File-Layout)<br>
+### [Storing Multi-View Images in OpenEXR Files](https://github.com/smartin-13/openexr-website/wiki/Storing-Multi-View-Images-in-OpenEXR-Files)<br>
+### [Interpreting OpenEXR Deep Pixel](https://github.com/smartin-13/openexr-website/wiki/Interpreting-OpenEXR-Deep-Pixels)<br>
+### [The Theory of OpenEXR Deep Samples](https://github.com/smartin-13/openexr-website/wiki/The-Theory-of-OpenEXR-Deep-Samples)
