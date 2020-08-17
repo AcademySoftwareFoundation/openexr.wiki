@@ -1,6 +1,3 @@
-# Technical Introduction to OpenEXR
-
-> Last Update: 05/29/2020<br>
 > Florian Kainz, Rod Bogart<br>
 > Industrial Light & Magic
 <br>
@@ -672,5 +669,6 @@ source code for public release and maintains the OpenEXR software
 distribution. The PXR24 compression method is based on an algorithm
 written by Loren Carpenter at Pixar Animation Studios.
 
-OpenEXR was developed at Industrial Light & Magic, a division of Lucas
-Digital Ltd. LLC, Marin County, California.
+OpenEXR was originally developed at Industrial Light & Magic, a
+division of Lucas Digital Ltd. LLC, Marin County, California. OpenEXR
+is now a project of the [Academy Software Foundation](https://aswf.io).

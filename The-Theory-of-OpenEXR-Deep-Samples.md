@@ -1,7 +1,5 @@
-# The Theory of OpenEXR Deep Samples
-
 > Peter Hillman<br>
-> Weta Digital Ltd<br>
+> Weta Digital, Ltd<br>
 
 <span id="anchor"></span>Definitions
 ====================================

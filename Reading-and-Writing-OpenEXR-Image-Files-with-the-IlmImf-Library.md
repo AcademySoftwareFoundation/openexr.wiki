@@ -1,6 +1,3 @@
-# Reading and Writing OpenEXR Image Files with the IlmImf Library
-
-> Last Update: 06/08/20<br>
 > Florian Kainz<br>
 > Industrial Light & Magic
 

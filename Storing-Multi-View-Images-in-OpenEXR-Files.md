@@ -1,8 +1,5 @@
-# Storing Multi-View Images in OpenEXR Files
-
-> Last Update: 06/03/20<br>
 > Peter Hillman and Matt Welford<br>
-> Weta Digital<br>
+> Weta Digital, Ltd<br>
 
 This document recommends a standard way to represent multi-view images
 in OpenEXR files. A “multi-view” image shows the same scene from

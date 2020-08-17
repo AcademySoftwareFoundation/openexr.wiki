@@ -1,6 +1,3 @@
-# OpenEXR File Layout
-
-> Last Update: 06/03/20<br>
 > Florian Kainz<br>
 > Industrial Light & Magic<br>
 
