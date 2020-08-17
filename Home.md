@@ -1,4 +1,4 @@
-### [Technical Introduction to OpenEXR](https://github.com/AcademySoftwareFoundation/openexr/wiki/Technical-Introduction)<br>
+### [Technical Introduction to OpenEXR](https://github.com/AcademySoftwareFoundation/openexr/wiki/Technical-Introduction-to-OpenEXR)<br>
 ### [Reading and Writing OpenEXR Image Files with the ILMImf Library](https://github.com/AcademySoftwareFoundation/openexr/wiki/Reading-and-Writing-OpenEXR-Image-Files-with-the-IlmImf-Library)<br>
 ### [The OpenEXR File Layout](https://github.com/AcademySoftwareFoundation/openexr/wiki/OpenEXR-File-Layout)<br>
 ### [Storing Multi-View Images in OpenEXR Files](https://github.com/AcademySoftwareFoundation/openexr/wiki/Storing-Multi-View-Images-in-OpenEXR-Files)<br>
