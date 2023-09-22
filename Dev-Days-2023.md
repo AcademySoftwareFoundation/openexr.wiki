@@ -106,6 +106,11 @@ form](https://docs.google.com/forms/d/e/1FAIpQLSf3IWoxfQSUfEvsLDVL0uvn1tnER-kSct
 
 Before October 12:
 
+- Consider attending the OpenEXR Technical Steering Committee meeting
+  on October 5, 2023, at 1:30pm Pacific Time. The calendar invite is
+  [here](https://lists.aswf.io/g/openexr-dev/viewevent?repeatid=15006&eventid=1800539&calstart=2023-10-05). Meet
+  the maintainers and ask any questions.
+
 - If you're doing this at work, arrange with your supervisor to get
   the time on those days to work on it.
 
