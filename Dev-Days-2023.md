@@ -183,7 +183,10 @@ Generally speaking, several areas are good for a first contribution:
   simple files are meant to illustrate the behavior of the file
   format, but many features are missing from the suite.
 
-  
+A list of ideas for more substantial contributions is on the [OpenEXR
+wiki](https://wiki.aswf.io/display/OEXR/OpenEXR+Project+Ideas). Although
+these are beyond the scope of the spirit of Dev Days, feel free to
+discuss these as well.
 
 
 
